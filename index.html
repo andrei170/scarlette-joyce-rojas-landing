@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scarlette Joyce Rojas - Money Mindset Wealth Management</title>
+<meta name="description" content="The behavioral finance framework that helped 500+ clients stop self-sabotaging and start building real wealth. Apply for coaching with Scarlette Joyce Rojas.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#07090e;--bg-2:#0c1018;--surface:#121822;--line:rgba(201,169,80,.12);
+--text:#f4f1e8;--muted:#9a927e;--gold:#c9a950;--gold-2:#e2ca6a;--gold-3:#f0dfa0;
+--emerald:#1a7a5a;--emerald-2:#25a87a;--emerald-glow:rgba(26,122,90,.15);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(201,169,80,.015) 1px,transparent 1px),linear-gradient(90deg,rgba(201,169,80,.015) 1px,transparent 1px);background-size:48px 48px;pointer-events:none;z-index:0}
+body::after{content:'';position:fixed;top:-20%;left:50%;transform:translateX(-50%);width:80%;height:60%;background:radial-gradient(ellipse,rgba(26,122,90,.06) 0%,transparent 60%);pointer-events:none;z-index:0}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+nav{padding:28px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,9,14,.94);backdrop-filter:blur(14px);z-index:100}
+.nav-inner{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:20px;letter-spacing:.02em}
+.logo span{background:linear-gradient(135deg,var(--gold) 0%,var(--gold-3) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-cta{padding:10px 22px;background:linear-gradient(135deg,var(--emerald) 0%,var(--emerald-2) 100%);color:#fff;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;transition:.2s}
+.nav-cta:hover{opacity:.9}
+section{padding:100px 0;position:relative}
+.eyebrow{display:inline-block;padding:6px 14px;background:rgba(26,122,90,.1);border:1px solid rgba(26,122,90,.3);border-radius:20px;font-size:12px;font-weight:600;color:var(--emerald-2);letter-spacing:.15em;text-transform:uppercase;margin-bottom:24px}
+.eyebrow-gold{background:rgba(201,169,80,.1);border-color:rgba(201,169,80,.3);color:var(--gold-2)}
+h1{font-size:clamp(40px,5.5vw,72px);font-weight:800;line-height:1.05;letter-spacing:-.03em;margin-bottom:24px}
+h1 em{font-style:normal;background:linear-gradient(135deg,var(--gold) 0%,var(--gold-3) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-size:clamp(30px,4vw,48px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin-bottom:20px}
+h3{font-size:22px;font-weight:600;margin-bottom:14px}
+p{color:var(--muted);font-size:17px;max-width:680px}
+.hero{padding-top:80px;text-align:center}
+.hero p{font-size:20px;margin:0 auto 40px;max-width:720px}
+.cta-primary{display:inline-block;padding:18px 38px;background:linear-gradient(135deg,var(--emerald) 0%,var(--emerald-2) 100%);color:#fff;text-decoration:none;border-radius:12px;font-weight:700;font-size:16px;box-shadow:0 10px 40px rgba(26,122,90,.3);transition:.2s}
+.cta-primary:hover{transform:translateY(-2px)}
+.cta-gold{background:linear-gradient(135deg,var(--gold) 0%,var(--gold-2) 100%);color:#0a0805;box-shadow:0 10px 40px rgba(201,169,80,.25)}
+.vsl-box{max-width:900px;margin:60px auto;aspect-ratio:16/9;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.vsl-box::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(26,122,90,.08) 0%,transparent 60%)}
+.play-btn{width:88px;height:88px;border-radius:50%;background:rgba(26,122,90,.15);border:2px solid var(--emerald);display:flex;align-items:center;justify-content:center;z-index:1;transition:.2s}
+.play-btn:hover{background:rgba(26,122,90,.25)}
+.play-btn svg{width:32px;height:32px;fill:var(--emerald-2);margin-left:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin:80px 0 0;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-num{font-size:40px;font-weight:800;background:linear-gradient(135deg,var(--gold) 0%,var(--gold-3) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em}
+.stat-label{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-top:6px}
+.problem-grid,.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
+.card{padding:36px;background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;transition:.3s}
+.card:hover{border-color:rgba(26,122,90,.4);transform:translateY(-4px)}
+.card-num{font-size:14px;color:var(--emerald-2);font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}
+.card h3{color:var(--text)}
+.card p{font-size:15px}
+.divider{height:1px;background:linear-gradient(90deg,transparent 0%,var(--line) 50%,transparent 100%)}
+.lead-capture{background:linear-gradient(135deg,rgba(26,122,90,.08) 0%,rgba(201,169,80,.05) 100%);border:1px solid rgba(26,122,90,.2);border-radius:24px;padding:70px 60px;text-align:center;margin:80px 0}
+.lead-capture h2{max-width:640px;margin:0 auto 20px}
+.form-row{display:flex;gap:12px;max-width:520px;margin:36px auto 0}
+.form-row input{flex:1;padding:18px 22px;background:var(--bg);border:1px solid var(--line);border-radius:12px;color:var(--text);font-size:15px;font-family:inherit}
+.form-row input:focus{outline:none;border-color:var(--emerald)}
+.form-row button{padding:18px 32px;background:linear-gradient(135deg,var(--emerald) 0%,var(--emerald-2) 100%);color:#fff;border:none;border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit;transition:.2s}
+.form-row button:hover{opacity:.9}
+.offer-box{background:linear-gradient(135deg,#0d1218 0%,#151d28 100%);border:1px solid rgba(201,169,80,.2);border-radius:24px;padding:60px;margin-top:40px}
+.offer-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.offer-price{font-size:48px;font-weight:800;background:linear-gradient(135deg,var(--gold) 0%,var(--gold-3) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em}
+.offer-price small{font-size:18px;color:var(--muted);font-weight:500;-webkit-text-fill-color:var(--muted)}
+.feature-list{list-style:none;margin-top:24px}
+.feature-list li{padding:12px 0;color:var(--text);display:flex;align-items:flex-start;gap:12px;font-size:15px}
+.feature-list li::before{content:'';width:8px;height:8px;background:var(--emerald-2);border-radius:50%;flex-shrink:0;margin-top:8px}
+.bio{display:grid;grid-template-columns:1fr 1.5fr;gap:60px;align-items:center}
+.bio-img{aspect-ratio:4/5;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:20px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.faq-item{border-bottom:1px solid var(--line);padding:24px 0;cursor:pointer}
+.faq-q{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:18px;color:var(--text)}
+.faq-plus{width:24px;height:24px;position:relative;flex-shrink:0}
+.faq-plus::before,.faq-plus::after{content:'';position:absolute;background:var(--emerald-2);top:50%;left:50%;transition:.3s}
+.faq-plus::before{width:14px;height:2px;transform:translate(-50%,-50%)}
+.faq-plus::after{width:2px;height:14px;transform:translate(-50%,-50%)}
+.faq-item.open .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-a{max-height:0;overflow:hidden;transition:.3s}
+.faq-item.open .faq-a{max-height:300px;padding-top:14px}
+.footer{padding:60px 0;border-top:1px solid var(--line);text-align:center}
+.footer p{margin:0 auto;font-size:14px}
+.accent-line{width:60px;height:3px;background:linear-gradient(135deg,var(--emerald) 0%,var(--gold) 100%);border-radius:2px;margin-bottom:24px}
+@media(max-width:768px){
+.problem-grid,.pillar-grid,.stats{grid-template-columns:1fr}
+.offer-grid,.bio{grid-template-columns:1fr}
+.lead-capture,.offer-box{padding:40px 24px}
+.form-row{flex-direction:column}
+section{padding:70px 0}
+.stats{gap:20px}
+}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+<nav>
+<div class="container nav-inner">
+<div class="logo">MONEY MINDSET <span>WEALTH</span></div>
+<a href="#apply" class="nav-cta">Apply Now</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow reveal">MONEY MINDSET COACHING</div>
+<h1 class="reveal">Stop Self-Sabotaging Your Finances. Start Building <em>Real Wealth.</em></h1>
+<p class="reveal">20+ years in banking and behavioral finance. $120M+ in managed assets. 500+ clients who stopped fighting their money and started growing it. Here is the framework.</p>
+<div class="vsl-box reveal">
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<a href="#apply" class="cta-primary reveal">Apply For Coaching</a>
+<div class="stats reveal">
+<div><div class="stat-num">$120M+</div><div class="stat-label">Assets Managed</div></div>
+<div><div class="stat-num">500+</div><div class="stat-label">Clients Served</div></div>
+<div><div class="stat-num">20+</div><div class="stat-label">Years In Finance</div></div>
+<div><div class="stat-num">13.7M</div><div class="stat-label">Video Views</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE PROBLEM</div>
+<h2 class="reveal">78% Of Americans Live<br>Paycheck To Paycheck</h2>
+<p class="reveal" style="font-size:18px">Most of them earn enough to stop. The problem is not income. It is what you believe about money.</p>
+<div class="problem-grid">
+<div class="card reveal"><div class="card-num">PATTERN 01</div><h3>The Inherited Ceiling</h3><p>Your parents' relationship with money became yours. You absorbed their beliefs before age 10. Now those beliefs cap how much you allow yourself to earn, save, and keep.</p></div>
+<div class="card reveal"><div class="card-num">PATTERN 02</div><h3>The Sabotage Cycle</h3><p>You save $5,000 and then find a reason to spend it. You get a raise and your expenses expand to match. Your subconscious has a set point for how much wealth you are "allowed" to hold.</p></div>
+<div class="card reveal"><div class="card-num">PATTERN 03</div><h3>The Knowledge Myth</h3><p>You have read the books. Downloaded the apps. Tried the budgets. None of them stuck. Because information without belief change is like a diet without addressing the emotional eating.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow eyebrow-gold reveal">THE FRAMEWORK</div>
+<h2 class="reveal">The Money Mindset Method:<br>Three Steps To Lasting Wealth</h2>
+<div class="pillar-grid">
+<div class="card reveal"><div class="card-num">STEP 1</div><h3>The Belief Audit</h3><p>We identify the subconscious beliefs driving your financial behavior. A behavioral finance assessment built from 20 years of pattern recognition across 500+ clients. One session. Full clarity.</p></div>
+<div class="card reveal"><div class="card-num">STEP 2</div><h3>The Rewrite</h3><p>We trace each belief to its origin, examine whether it still serves you, and replace it with one aligned to your actual goals. Active coaching, not passive affirmations. 4-8 sessions.</p></div>
+<div class="card reveal"><div class="card-num">STEP 3</div><h3>The System</h3><p>Investment plan, savings structure, retirement timeline, risk profile. Matched to your psychology, not a generic template. Where 20 years of Wall Street experience meets behavioral finance.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="lead-capture reveal">
+<div class="eyebrow">FREE ASSESSMENT</div>
+<h2>The Money Mindset Assessment</h2>
+<p style="margin:0 auto">Five minutes. Identify the hidden beliefs costing you money every month. Based on the same behavioral finance framework used with 500+ private clients.</p>
+<form class="form-row" onsubmit="event.preventDefault();alert('Check your inbox for your assessment results.')">
+<input type="email" placeholder="Enter your email" required>
+<button type="submit">Get My Results</button>
+</form>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="apply">
+<div class="container">
+<div class="eyebrow eyebrow-gold reveal">THE PROGRAM</div>
+<h2 class="reveal">Money Mindset Coaching</h2>
+<div class="offer-box reveal">
+<div class="offer-grid">
+<div>
+<div class="offer-price">Application<small> only. Flexible plans available.</small></div>
+<p style="margin-top:16px">A structured coaching program combining behavioral finance with investment strategy. We fix your relationship with money first, then build the financial infrastructure to match. Investment is discussed on your qualification call. Most accepted clients qualify for payment plans.</p>
+<ul class="feature-list">
+<li>Behavioral finance assessment (identify your specific wealth blocks)</li>
+<li>1-on-1 coaching sessions with Scarlette (belief rewrite protocol)</li>
+<li>Custom investment strategy matched to your psychology</li>
+<li>Ongoing accountability and progress tracking</li>
+<li>Access to Bankroll Bootcamp curriculum</li>
+<li>Direct line to a licensed advisor with $120M+ under management</li>
+<li>Clients typically see measurable shifts within 4-8 sessions</li>
+</ul>
+</div>
+<div>
+<div style="background:rgba(26,122,90,.08);border:1px solid rgba(26,122,90,.2);border-radius:16px;padding:32px;text-align:center">
+<div class="eyebrow">CLIENT RESULT</div>
+<h3 style="margin-bottom:12px">Patricia. 10 Years. Now Retired.</h3>
+<p style="margin:0 auto 24px">Came in unable to look at her bank account. Today she is financially independent with a full retirement plan built from scratch.</p>
+<a href="#apply" class="cta-primary" style="width:100%">Apply Now</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="bio">
+<div class="bio-img reveal">[Scarlette's headshot]</div>
+<div class="reveal">
+<div class="eyebrow">ABOUT SCARLETTE</div>
+<h2>From A Broke Single Mom In Jersey To Managing $120M+</h2>
+<p style="font-size:17px;margin-top:20px">I grew up watching my immigrant parents work hard and still struggle. I got my MBA, worked at JP Morgan and Citigroup, earned six figures. And I was still broke. Because the problem was never the money. It was what I believed about money.</p>
+<p style="margin-top:16px">When I fixed that, everything changed. I built Money Mindset Wealth Management, a boutique firm managing over $120 million. I wrote a bestselling book. I have spoken at JP Morgan, Invesco, and LPL Financial. And I have helped 500+ clients do the same internal shift that changed my life.</p>
+<p style="margin-top:16px">My firm is one of the few Latina-owned investment practices near New York. I combine behavioral finance with real portfolio management. Because a budget without a belief change is just a list you will ignore.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container" style="max-width:820px">
+<div class="eyebrow reveal">FAQ</div>
+<h2 class="reveal">Common Questions</h2>
+<div style="margin-top:40px">
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>How is this different from a regular financial advisor?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Most advisors tell you where to put your money. I fix why you keep losing it. We address the behavioral and psychological patterns first, then build the financial strategy. That is why my clients stick to their plans when others quit after two months.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>I already know I should be saving. Will this really change anything?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Knowing and doing are different things. 95% of financial decisions are subconscious. If knowledge alone worked, nobody earning $100K+ would have credit card debt. We work on the operating system, not just the instructions.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>How long does it take to see results?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Most clients report meaningful shifts in their financial behavior within 4-8 sessions. The belief audit alone often creates an immediate change in awareness. Full financial infrastructure (portfolio, retirement plan, savings system) typically takes 3-6 months to build out.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Do I need to have a high income to work with you?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>No. The coaching side is for anyone with money blocks holding them back, regardless of income. The full advisory (portfolio management) is best suited for professionals earning $100K+ who want both the psychological and financial infrastructure built together.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Is this like therapy?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>No. This is behavioral finance coaching, not clinical therapy. We focus specifically on financial beliefs, habits, and decision-making. I bring 20 years of banking and investment experience to the table, not a therapy license. If deeper psychological work is needed, I will refer you to the right professional.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="text-align:center">
+<div class="container">
+<h2 class="reveal">Your Relationship With Money<br>Can Change. Starting Now.</h2>
+<p class="reveal" style="margin:20px auto 40px">Applications reviewed within 48 hours. If we are a fit, we will schedule a call to discuss your specific situation and the right path forward.</p>
+<a href="#apply" class="cta-primary cta-gold reveal">Apply Now</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<p style="color:var(--muted)">&copy; 2026 Money Mindset Wealth Management. Securities offered through LPL Financial, Member FINRA/SIPC.</p>
+</div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script>
+</body>
+</html>
